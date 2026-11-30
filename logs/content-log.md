@@ -469,3 +469,15 @@ Read before building; append after printing. Riddles/jokes/words are in riddle-l
 - Puzzle: sudoku 5x5
 - Comic: gibbon-duet gag ("Gibbons sing a duet every morning!" / "Let's sing one too!" / "Next morning, 6 a.m..." "LA LA LAAA!" + AROO! sfx / "Maybe a QUIET duet?"); cabin backdrop in panels 1-2 (panel 2 mirrored), sledhill backdrop in panels 3-4 (panel 4 mirrored); fox hold/surprised red beanie + book; bear think/happy blue scarf, cheer/grin blue scarf, tada/laugh blue scarf; Mackenzie sit/happy, scared/surprised, sit/sleepy; uni facepalm/smug gold earmuffs
 - Critter: none (Saturday)
+
+## 2026-11-30
+- Headline: "Holiday Nights Glow at Greenfield Village" [local] (The Henry Ford, "Holiday Nights in Greenfield Village" event page, 2026 season, ticket notes updated Nov. 25, 2026 + Visit Detroit event listing; Dec 3-6, 10-13, 17-23, 26-28, 6:30-10 pm, Dearborn; skating, Model T and horse-drawn wagon rides, carolers, cocoa, fireworks finale and sing-along)
+- News: none printed, no room (Monday NFL page, fantasy box, crossword); not printed: Hello, Little Tiger Cat! [animals] (Science News Explores, Nov. 24, 2026; Leopardus tilcayo, Bolivia); A Drone Catches Whale Breath [science] (Good News Network, Nov. 21, 2026; humpback genomes from drone breath samples, St Andrews); Happy 100th Birthday, Route 66! [history] (AZFamily, Nov. 11, 2026; Flagstaff classic cars)
+- Extras: none
+- Word: eager
+- Headline photo: no photo (music icon); Openverse lit-tree photo openverse:c2b597da-7bea-4ee8-8e66-fdf89c03073f downloaded but rejected (palm trees, tree-lighting banners, not a match)
+- NFL page: Week 13 Sunday scores (10 games) confirmed ESPN API + CBS Sports; highlights Patriots 35, Chargers 10 (Stevenson 4 TD) and 49ers 20, Seahawks 17 (comeback from 14 down); MNF Panthers (5-5) at Buccaneers (3-7) 8:15 ESPN (ESPN API + CBS). Sunday Magic 108, Pistons 101 (ESPN + CBS). Lions report: 8-3, next Sun Dec 6 at Atlanta 1:00 pm (TV single-source, left out). Tonight: Pistons vs. Nuggets 7:00 (ESPN + CBS). Fantasy top performers (Stevenson 42.0, Taylor 32.9, Smith-Njigba 26.8, Bijan 26.3, Stroud 24.5) left out, no room. Seaholm/Groves left out (no results posted)
+- Homework: none found
+- Puzzle: crossword SKATING, EAGER, LIONS, COCOA, PISTONS
+- Comic: wish-list gag ("Tomorrow is December!" "Wish list time!" / "How long IS it?" / "Later..." "It's taller than me!" / "Wish #1: more paper!"); mainstreet backdrop panel 1, bedroom backdrop panels 2-3 (panel 2 mirrored), fireplace backdrop panel 4 (mirrored); fox cheer/grin red earmuffs, facepalm/laugh red earmuffs; bear think/happy blue scarf, hold/proud blue scarf + book, tada/grin blue scarf; uni shrug/surprised pink bow; Bob point/surprised + book prop; Mackenzie sit/worried
+- Critter: none (Monday)
