@@ -481,3 +481,15 @@ Read before building; append after printing. Riddles/jokes/words are in riddle-l
 - Puzzle: crossword SKATING, EAGER, LIONS, COCOA, PISTONS
 - Comic: wish-list gag ("Tomorrow is December!" "Wish list time!" / "How long IS it?" / "Later..." "It's taller than me!" / "Wish #1: more paper!"); mainstreet backdrop panel 1, bedroom backdrop panels 2-3 (panel 2 mirrored), fireplace backdrop panel 4 (mirrored); fox cheer/grin red earmuffs, facepalm/laugh red earmuffs; bear think/happy blue scarf, hold/proud blue scarf + book, tada/grin blue scarf; uni shrug/surprised pink bow; Bob point/surprised + book prop; Mackenzie sit/worried
 - Critter: none (Monday)
+
+## 2026-12-01
+- Headline: "Noel Night Is Back!" [local] (WRIF, "Noel Night Returns To Midtown Detroit Dec. 5," Nov. 23, 2026 + Detroit Public Library Noel Night 2026 page + RAW Detroit, Oct. 30, 2026; Midtown Detroit Sat Dec 5, 4-9 pm, began 1973, paused 2025; DIA Santa, Michigan Science Center "Starry Skies", MOCA art, Wright Museum ice sculptures; DPL Main Library Santa/Mrs. Claus/Grinch, Derrick Barnes reads "Santa's Gotta Go!" at 5, menorah lighting at 7)
+- News: printed: none beside the headline, no room (fantasy box, MDA box, critter, sports page); not printed: Earth Has a Tiny Extra Moon [science] (Smithsonian Magazine, Nov. 25, 2026; mini-moon 2026 QQ8); A Dog Earns a "Dogtorate" [people] (Good News Network, Nov. 30, 2026; McGee the lurcher, York St John University); Checkmate on a Mountaintop [world] (UPI, Nov. 24, 2026; highest chess game, Chimborazo)
+- Extras: This Week in History, Apollo 17 "Blue Marble" photo Dec. 7, 1972 (NASA); not printed: Fun Fact, Chimborazo's peak is farthest from Earth's center (NOAA Ocean Service)
+- Word: glisten
+- Headline photo: no photo (star icon); Openverse and Wikimedia Commons rate-limited (429)
+- Sports: Monday scores Panthers 38, Buccaneers 20 (MNF) and Pistons 112, Nuggets 99 (ESPN API + CBS Sports); Rockets 110, Lakers 105 and Hurricanes 5, Rangers 0 confirmed but cut for space. Lions report: 8-3, Sun Dec 6 at Atlanta 1:00 pm CBS (ESPN API + CBS). Tonight: Red Wings vs. Calgary 7:00 (ESPN API + NHL API). Fantasy top performers (Hubbard 44.0, Irving 29.7, Coker 28.2, PPR from ESPN + CBS box scores) left out for space. Seaholm/Groves left out (seasons ended)
+- Homework: none found
+- Puzzle: sudoku 5x5
+- Comic: Pizza Crunchers gag ("Lunch today: Pizza Crunchers!" "Pizza that CRUNCHES?" / "I'll test one... for science!" "Go, Big Bear!" / CRUNCH! sfx "It DOES crunch!" / "Mack heard CRUNCH and came running!" "WOOF!"); drawn classroom scene in panels 1-2 (panel 2 mirrored), bakery backdrop in panels 3-4 (panel 4 mirrored); fox point/happy green beanie, facepalm/grin green beanie; bear think/surprised, hold/proud + pizza, tada/laugh + pizza; uni cheer/grin pink scarf; Mackenzie run/surprised, sit/love
+- Critter: Harp Seal Pup with its mom (NOAA Fisheries, public domain) noaa:fisheries.noaa.gov/s3/2021-05/750x500-harp-seal-with-pup.jpg; fact from NOAA Fisheries harp seal species page
