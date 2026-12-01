@@ -1,0 +1,47 @@
+{
+ "month": "December",
+ "days": {
+  "1": {
+   "weekday": "Tuesday",
+   "entree": "Whole Grain Breaded Pizza Crunchers with Marinara and Cheese with Steamed Peas",
+   "half_day": false,
+   "no_school": false,
+   "theme": null
+  },
+  "2": {
+   "weekday": "Wednesday",
+   "entree": "Smart Slice Cheese Pizza or Smart Slice Pepperoni Pizza",
+   "half_day": false,
+   "no_school": false,
+   "theme": null
+  },
+  "3": {
+   "weekday": "Thursday",
+   "entree": "Crispy Chicken Sandwich with Roasted Cinnamon Carrots",
+   "half_day": false,
+   "no_school": false,
+   "theme": null
+  },
+  "4": {
+   "weekday": "Friday",
+   "entree": "Mini Chicken Corndogs with Steamed Broccoli with Cheddar Cheese",
+   "half_day": false,
+   "no_school": false,
+   "theme": null
+  },
+  "30": {
+   "weekday": "Monday",
+   "entree": "Emoji Brunch! Chicken & Waffles with Special Emoji Shaped Waffles",
+   "half_day": false,
+   "no_school": false,
+   "theme": "BrunchforLunch"
+  }
+ },
+ "url": "https://resources.finalsite.net/images/v1796051185/birminghamk12mius/gztbir8bh9frlgndr9oi/EleDECWeds2026.pdf",
+ "year": 2026,
+ "month_num": 12,
+ "problems": [
+  "day 30: grid column Monday but Wednesday on the calendar",
+  "day 30: Wednesday without pizza (Emoji Brunch! Chicken & Waffles with Spe)"
+ ]
+}
