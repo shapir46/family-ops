@@ -4,7 +4,7 @@ Jacob Shapiro's family automation. This is a **private** repo because it holds k
 
 ## What runs here
 - **Daily, about 6:30 AM America/New_York** (Claude Code routine "Family digest", live since 2026-10-10): run the `family-digest` skill (Steps 1–6), then the `daily-scoop` skill (Step 7), in that order. The scoop reuses the digest's gathered data. The run then commits its log appends, the day's `state/` file, the day's newspaper PDF (`editions/`) and any new lunch-menu URL to `main`. The old Cowork routine is retired (disabled, not deleted).
-- Recipients and destinations: the digest goes by Outlook email to jacob@ivanhoecompanies.com and Rebekah.Shapiro@gmail.com, and the scoop goes to the home printer relay.
+- Recipients and destinations: the digest goes by Outlook email to jacob@ivanhoecompanies.com only (Rebekah was removed 2026-12-01 at Jacob's request), and the scoop goes to the home printer relay.
 
 ## Three areas: where every change goes
 | You want to… | Command | Changes only |

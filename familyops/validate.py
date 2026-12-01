@@ -7,7 +7,6 @@ from datetime import date
 from html.parser import HTMLParser
 
 JACOB = "jacob@ivanhoecompanies.com"
-REBEKAH = "rebekah.shapiro@gmail.com"
 
 MONTHS = {m: i for i, m in enumerate(["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct",
                                       "Nov", "Dec"], 1)}
@@ -106,7 +105,7 @@ def recipients(to: list[str], shadow: bool) -> list[str]:
     got = {a.strip().lower() for a in to}
     if shadow:
         return [] if got == {JACOB} else [f"shadow mode must send to {JACOB} only, got {sorted(got)}"]
-    want = {JACOB, REBEKAH}
+    want = {JACOB}   # Rebekah stopped receiving the digest (Jacob, 2026-12-01)
     return [] if got == want else [f"live recipients must be {sorted(want)}, got {sorted(got)}"]
 
 

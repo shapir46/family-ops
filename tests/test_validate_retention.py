@@ -45,7 +45,8 @@ def test_email_html_rules():
 def test_recipients():
     assert V.recipients(["jacob@ivanhoecompanies.com"], shadow=True) == []
     assert V.recipients(["jacob@ivanhoecompanies.com", "Rebekah.Shapiro@gmail.com"], shadow=True)
-    assert V.recipients(["Jacob@ivanhoecompanies.com", "Rebekah.Shapiro@gmail.com"], shadow=False) == []
+    assert V.recipients(["Jacob@ivanhoecompanies.com"], shadow=False) == []
+    assert V.recipients(["jacob@ivanhoecompanies.com", "Rebekah.Shapiro@gmail.com"], shadow=False)   # no longer a recipient (2026-12-01)
 
 
 def test_retention_rules():

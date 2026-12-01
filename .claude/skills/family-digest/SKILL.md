@@ -244,7 +244,7 @@ Rules:
 
 ## Step 5 — Send
 Use `outlook_send_mail`:
-- To: jacob@ivanhoecompanies.com, Rebekah.Shapiro@gmail.com
+- To: jacob@ivanhoecompanies.com only. Rebekah no longer receives the digest (Jacob, 2026-12-01): never add her as To, Cc or Bcc.
 - Subject: `Family Digest — {Month D, YYYY}` using today's date
 - `bodyType: "html"`
 - Body: the digest as clean semantic HTML. Start with the 📰 newspaper `<p>` (Mon–Sat), then the 🍽️ Lunch banner's `<h3>` (when there is one), then the first `<h2>` — no `<h1>`, since the subject line already carries the title.
