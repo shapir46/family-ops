@@ -493,3 +493,15 @@ Read before building; append after printing. Riddles/jokes/words are in riddle-l
 - Puzzle: sudoku 5x5
 - Comic: Pizza Crunchers gag ("Lunch today: Pizza Crunchers!" "Pizza that CRUNCHES?" / "I'll test one... for science!" "Go, Big Bear!" / CRUNCH! sfx "It DOES crunch!" / "Mack heard CRUNCH and came running!" "WOOF!"); drawn classroom scene in panels 1-2 (panel 2 mirrored), bakery backdrop in panels 3-4 (panel 4 mirrored); fox point/happy green beanie, facepalm/grin green beanie; bear think/surprised, hold/proud + pizza, tada/laugh + pizza; uni cheer/grin pink scarf; Mackenzie run/surprised, sit/love
 - Critter: Harp Seal Pup with its mom (NOAA Fisheries, public domain) noaa:fisheries.noaa.gov/s3/2021-05/750x500-harp-seal-with-pup.jpg; fact from NOAA Fisheries harp seal species page
+
+## 2026-12-02
+- Headline: "Get Fit at an Art Museum!" [arts] (Smithsonian Magazine, Nov. 30, 2026 + Kunstpalast exhibition page / Visit Düsseldorf listing; "GYM: Fit with Art," Kunstpalast Düsseldorf, Nov. 5, 2026 - Feb. 21, 2027, 20+ workout stations in 49 rooms, crunches by a Rubens painting, yoga classes, 100 years since the 1926 GeSoLei health fair)
+- News: The Grinch Takes the Stage in Detroit [local] (313 Presents + LittleGuide Detroit; Grinch musical at the Fox Theatre through Dec. 6); Tech Corner: A Robot Arm Catches a Space Delivery [tech] (NASA, Dec. 1, 2026; Cygnus XL launched Nov. 29, captured by Canadarm2, Jessica Watkins); not printed, no room: A Sea Lion Takes a Wrong Turn [animals] (UPI, Dec. 1, 2026; sea lion in Cal Fire station lot, Pescadero, Nov. 29)
+- Extras: none printed; not printed: This Week in History, Walt Disney born Dec. 5, 1901; Fun Fact, six-sided snowflakes (NOAA); Winter Activity, pine cone bird feeder
+- Word: cargo
+- Headline photo: no photo (palette icon); Openverse rate-limited (429)
+- Sports: Tuesday scores Flames 3, Red Wings 1; Bulls 123, Knicks 117; Pacers 124, Cavaliers 107 (ESPN API + CBS Sports / NHL.com API); Avalanche 6, Bruins 3 confirmed but cut for space. Lions report: 8-3, lost 39-35 to Bears on Thanksgiving, Sun Dec 6 at Atlanta 1:00 pm CBS (ESPN API + CBS). Tonight: Pistons vs. Grizzlies 7:00 (ESPN API + CBS). Seaholm/Groves left out (MaxPreps only, no second source)
+- Homework: none found
+- Puzzle: crossword MUSEUM, CARGO, GRINCH, SNOW
+- Comic: museum-gym gag ("A museum where you EXERCISE?" "Art AND sit-ups!" / "Watch my museum muscles!" / "Ten sit-ups later..." Zzz sfx "Woof?" / "Now HE'S the art!" "\"Sleeping Bear\"!"); museum backdrop in panels 1-2 (panel 2 mirrored), stage backdrop in panels 3-4 (panel 4 mirrored); fox point/surprised glasses, facepalm/laugh glasses; bear think/happy orange cap, tada/grin orange cap, sit/sleepy orange cap; uni wave/laugh pink bow, shrug/grin pink bow; Mackenzie sit/love
+- Critter: none (Wednesday)
