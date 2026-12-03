@@ -505,3 +505,15 @@ Read before building; append after printing. Riddles/jokes/words are in riddle-l
 - Puzzle: crossword MUSEUM, CARGO, GRINCH, SNOW
 - Comic: museum-gym gag ("A museum where you EXERCISE?" "Art AND sit-ups!" / "Watch my museum muscles!" / "Ten sit-ups later..." Zzz sfx "Woof?" / "Now HE'S the art!" "\"Sleeping Bear\"!"); museum backdrop in panels 1-2 (panel 2 mirrored), stage backdrop in panels 3-4 (panel 4 mirrored); fox point/surprised glasses, facepalm/laugh glasses; bear think/happy orange cap, tada/grin orange cap, sit/sleepy orange cap; uni wave/laugh pink bow, shrug/grin pink bow; Mackenzie sit/love
 - Critter: none (Wednesday)
+
+## 2026-12-03
+- Headline: "A Giant Menorah Lights Up Birmingham" [local] (Michigan Public community calendar, "Shain Park Menorah Lighting," Dec. 5, 2026 + Chabad Jewish Center of Bloomfield Hills, "Downtown Birmingham Chanukah Celebration," bhchabad.org/chanukah; Shain Park, Sat Dec 5, 6:30 pm, free, Winter Markt main stage; Winter Markt hours from Downtown Birmingham event page, Dec 4-6; Chanukah Dec 4-12 per Chabad.org)
+- News: none printed, no room (MDA box, sudoku, headline photo); not printed: The World's Biggest Marching Band [world] (UPI, Dec. 2, 2026; 13,919 musicians, Caracas); A Camel With Vampire Fangs! [animals] (ScienceAlert, Nov. 22, 2026; Vampyrocamelus); Say Hello to Aqua Splash! [arts] (Smithsonian Magazine, Dec. 2, 2026; Pantone 2027 color)
+- Extras: none printed; not printed: This Week in History, Engelbart mouse demo Dec. 9, 1968 (The Henry Ford); Fun Fact, camel hump is fat (San Diego Zoo)
+- Word: bundle
+- Headline photo: National Menorah, Washington DC (tedeytan / Flickr, CC BY-SA 2.0, cropped to remove sign text) openverse:3d6bbc8e-7d1d-4fff-957a-e94445eb65c6
+- Sports: Wednesday score Pistons 97, Grizzlies 89 (ESPN API + CBS Sports); Lakers 129, Pelicans 123 and Lightning 2, Canadiens 1 confirmed but cut for space. Lions report: 8-3, lost 39-35 to Bears on Thanksgiving, Sun Dec 6 at Atlanta 1:00 pm CBS (ESPN API + CBS/theScore). Tonight: Red Wings vs. Colorado 7:00 (NHL API + ESPN API). Seaholm/Groves left out (nothing confirmed)
+- Homework: none found
+- Puzzle: sudoku 5x5
+- Comic: wrapping-yourself gag ("Gift-wrapping time!" "I'm the BEST wrapper!" / "Ten minutes later..." "Where did Big Bear go?" / big red gift + MMMF! sfx "WOOF?!" / "You wrapped YOURSELF!" "Surprise! I'm a gift!"); drawn living scene panels 1-2 (panel 2 mirrored), fireplace backdrop panels 3-4 (panel 4 mirrored); fox hold/grin red bowtie + gift, shrug/surprised red bowtie, facepalm/laugh red bowtie; bear akimbo/proud green beanie, tada/grin green beanie + stars; uni think/worried purple earmuffs; Mackenzie sit/surprised; gift prop
+- Critter: none (Thursday)
