@@ -517,3 +517,15 @@ Read before building; append after printing. Riddles/jokes/words are in riddle-l
 - Puzzle: sudoku 5x5
 - Comic: wrapping-yourself gag ("Gift-wrapping time!" "I'm the BEST wrapper!" / "Ten minutes later..." "Where did Big Bear go?" / big red gift + MMMF! sfx "WOOF?!" / "You wrapped YOURSELF!" "Surprise! I'm a gift!"); drawn living scene panels 1-2 (panel 2 mirrored), fireplace backdrop panels 3-4 (panel 4 mirrored); fox hold/grin red bowtie + gift, shrug/surprised red bowtie, facepalm/laugh red bowtie; bear akimbo/proud green beanie, tada/grin green beanie + stars; uni think/worried purple earmuffs; Mackenzie sit/surprised; gift prop
 - Critter: none (Thursday)
+
+## 2026-12-04
+- Headline: "Greek Cheese Wins Big" [food] (Greek Reporter, Dec. 2, 2026 + AP via CTV News, Dec. 1, 2026; UNESCO adds Cyclades cheesemaking (Naxos, Paros, Tinos, Mykonos, Amorgos) to the intangible heritage list, Xiamen meeting Dec. 1; kariki ripens in a gourd)
+- News: printed: A Rubber Band Ball as Heavy as an Elephant [local] (Guinness World Records + Michigan DNR Belle Isle listing; Claude Moore, Detroit, 11,578 lb); not printed, no room: Say Hello to Aqua Splash! [arts] (Smithsonian Magazine + ABC7, Dec. 2026; Pantone 2027); Two Brothers Learn to Keep Bees [people] (Good News Network, Dec. 2, 2026 + Sundance; "The Boys and the Bees")
+- Extras: none printed; not printed: This Week in History, Montreal Canadiens founded Dec. 4, 1909; Fun Fact, honeybee waggle dance
+- Word: tradition
+- Headline photo: no photo (globe icon); Wikimedia Naxos graviera photo (commons:Naxos_Graviéra.jpg) downloaded but rejected (plain wrapped slice); Openverse/Wikimedia rate-limited
+- Sports: Thursday scores Avalanche 4, Red Wings 0 (ESPN API + NHL API); Chiefs 17, Rams 10 TNF (ESPN API + CBS); Heat 125, Wizards 121 (ESPN API + CBS); Cavaliers 116, Bulls 104 confirmed but cut for space. Lions report: 8-3, Sun Dec 6 at Atlanta 1:00 pm (ESPN API + CBS). Tonight: no Detroit pro games; Elle's game 7:15. Fantasy top performers left out (single source). Seaholm/Groves left out
+- Homework: none found
+- Puzzle: crossword CHEESE, GOATS, AQUA, BEES
+- Comic: Decades Day gag ("Decades Day! I'm 1980s!" "So rad!" / "What decade are YOU?" "Way older!" / "I'm from the ICE AGE!" "Woof?!" / "That's not a decade!" "It's the COOLEST!"); stage backdrop panels 1-2 (panel 2 mirrored), sledhill backdrop panels 3-4 (panel 4 mirrored); fox dance/grin shades + red cap, point/surprised shades + red cap, facepalm/laugh shades + red cap; uni cheer/laugh purple party hat; bear akimbo/proud sky-blue scarf, tada/grin sky-blue scarf + snowball, hold/smug sky-blue scarf + snowball; Mackenzie sit/surprised
+- Critter: Baby Goats (Amaury Laporte / Flickr, CC BY 2.0) openverse:00b347b8-4bb2-4372-b632-25da5fbbcb0b; fact from Merck Veterinary Manual
