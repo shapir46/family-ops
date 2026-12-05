@@ -52,3 +52,4 @@
 2026-12-02 | Where do snowmen keep their money? In a snow bank! | cargo
 2026-12-03 | Why did the gingerbread man go to the doctor? He was feeling crummy! | bundle
 2026-12-04 | Why did the dreidel go to bed early? It was all spun out! | tradition
+2026-12-05 | What do snowmen like to snack on? Ice Krispies treats! | frolic
