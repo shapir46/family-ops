@@ -541,3 +541,16 @@ Read before building; append after printing. Riddles/jokes/words are in riddle-l
 - Puzzle: sudoku 5x5
 - Comic: snowman-nose gag ("Snowman contest!" "Ready, set, ROLL!" / "Done! And a carrot nose!" / CHOMP! sfx "Mack! My snowman's nose!" / "Who NOSE where it went?"); sledhill backdrop panels 1-2 (panel 2 mirrored), cabin backdrop panels 3-4 (panel 4 mirrored); fox hold/grin red beanie + snowball, shrug/laugh red beanie; uni cheer/happy gold scarf; bear tada/proud purple earmuffs, scared/surprised purple earmuffs; Mackenzie run/laugh, sit/smug; snowman props
 - Critter: none (Saturday)
+
+## 2026-12-07
+- Headline: "Science Fun at Cranbrook Over Winter Break" [local] (Cranbrook Institute of Science, Discovery Days program page; "Celebrate Science" Dec 21-30, 11 am-3 pm, closed Dec 24-25, included with admission, members free, Bloomfield Hills)
+- News: none printed, no room (Monday NFL page, featured art, fantasy box, crossword); not printed: The Runaway Gingerbread Man [people] (Good News Network, Dec. 4, 2026; Jerry, Stacey Young's kindergarten, Pilot Grove, Missouri, ~50 letters)
+- Extras: none
+- Featured art: Untitled by Leo, Kindergarten
+- Word: journey
+- Headline photo: no photo (star icon); Openverse rate-limited (429)
+- NFL page: Week 14 Sunday scores (12 games) confirmed ESPN API + CBS Sports/AP recaps; highlight Lions 20, Falcons 12 (defense held Atlanta to four field goals); MNF Cowboys (5-7) at Seahawks (6-5) 8:15 pm (ESPN API + CBS; TV conflict ESPN vs ABC, left out). No Pistons/Red Wings Sunday. Lions report: 9-3, next Sun Dec 13 vs Titans at Ford Field 1:00 pm (CBS + ESPN). Tonight: no Detroit pro games. Fantasy top performers left out (no second source). Seaholm/Groves left out
+- Homework: none (Elle math checkpoint in the schedule)
+- Puzzle: crossword FALCONS, SCIENCE, CANDLES, PANCAKES, JOURNEY
+- Comic: windy-day cap gag ("Gusts up to 33 mph!" "Hold on to your cap!" / WHOOSH! sfx "MY CAP!" / "Mack's on it!" / Mackenzie wearing the cap: "It looks better on YOU!"); mainstreet backdrop panels 1-2 (panel 2 mirrored), playground backdrop panels 3-4 (panel 4 mirrored); fox stand/surprised red cap, run/worried, facepalm/laugh; bear point/grin orange scarf; uni cheer/laugh purple earmuffs; Mackenzie run/grin, sit/proud red cap
+- Critter: none (Monday)
