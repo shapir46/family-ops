@@ -54,3 +54,4 @@
 2026-12-04 | Why did the dreidel go to bed early? It was all spun out! | tradition
 2026-12-05 | What do snowmen like to snack on? Ice Krispies treats! | frolic
 2026-12-07 | What do you call a snowman with six-pack muscles? An abdominal snowman! | journey
+2026-12-08 | What do you call an oyster that won't share its snacks? Shellfish! | restore

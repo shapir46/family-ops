@@ -554,3 +554,15 @@ Read before building; append after printing. Riddles/jokes/words are in riddle-l
 - Puzzle: crossword FALCONS, SCIENCE, CANDLES, PANCAKES, JOURNEY
 - Comic: windy-day cap gag ("Gusts up to 33 mph!" "Hold on to your cap!" / WHOOSH! sfx "MY CAP!" / "Mack's on it!" / Mackenzie wearing the cap: "It looks better on YOU!"); mainstreet backdrop panels 1-2 (panel 2 mirrored), playground backdrop panels 3-4 (panel 4 mirrored); fox stand/surprised red cap, run/worried, facepalm/laugh; bear point/grin orange scarf; uni cheer/laugh purple earmuffs; Mackenzie run/grin, sit/proud red cap
 - Critter: none (Monday)
+
+## 2026-12-08
+- Headline: "Baby Oysters Are Back in Scotland!" [animals] (Heriot-Watt University news, "First oysters born in Dornoch Firth for over 100 years," Nov. 16, 2026 + ITV News, Nov. 16, 2026; DEEP restoration since 2017, 140,000+ juvenile oysters released, spat found by Gurjameer Ramday, goal ~4 million by 2031)
+- News: printed: Lanterns and Night Hikes for the Longest Night [local] (LittleGuide Detroit, "Where to Celebrate the Winter Solstice With Kids in Metro Detroit – 2026," Dec. 6, 2026; Cranbrook Winter Solstice Celebration Sat Dec 19 with 4:45 pm lantern parade, Red Oaks Nature Center solstice hike 6-8 pm); not printed, no room: The Runaway Gingerbread Man [people] (Good News Network, Dec. 4, 2026; Jerry, Stacey Young's kindergarten, Pilot Grove, Missouri, ~50 letters)
+- Extras: none
+- Word: restore
+- Headline photo: no photo (ship icon); Openverse rate-limited (429)
+- Sports: Monday scores Seahawks 36, Cowboys 10 (MNF; ESPN API + CBS Sports); Pacers 138, Heat 110 (ESPN API + CBS); Nets 118, Bulls 91 and Devils 9, Rangers 2 confirmed (ESPN/NHL API + CBS) but cut for space. Lions report: 9-3, next Sun Dec 13 vs Titans at Ford Field 1:00 pm. Tonight: no Detroit pro games (section left out). Fantasy top performers left out (no second source). Seaholm/Groves left out
+- Homework: Elle social studies quiz (Michigan's First People) Thu or Fri
+- Puzzle: sudoku 5x5
+- Comic: skating spin gag ("Watch my super spin!" "Go, Big Bear!" / WHOOSH! sfx "Too fast! Too fast!" / bear lands in snowpile, "Nice landing, Bear!" / "Best part of skating?" "The cocoa after!"); rink backdrop panels 1-2 (panel 2 mirrored), sledhill panel 3, cabin panel 4; bear tada/grin red beanie, scared/surprised red beanie, sit/sleepy red beanie + snowpile, hold/love red beanie + cocoa; fox cheer/happy blue earmuffs, point/worried blue earmuffs, hold/laugh blue earmuffs + mug; uni shrug/laugh purple scarf
+- Critter: Sea Otter (Mike Baird / Wikimedia Commons, CC BY 2.0) commons:Sea-otter-morro-bay_13.jpg; fact: densest fur of any animal, up to a million hairs per square inch
