@@ -55,3 +55,4 @@
 2026-12-05 | What do snowmen like to snack on? Ice Krispies treats! | frolic
 2026-12-07 | What do you call a snowman with six-pack muscles? An abdominal snowman! | journey
 2026-12-08 | What do you call an oyster that won't share its snacks? Shellfish! | restore
+2026-12-09 | What did one Chanukah candle say to the other? "Are you going out tonight?" | gallery

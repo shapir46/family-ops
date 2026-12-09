@@ -566,3 +566,15 @@ Read before building; append after printing. Riddles/jokes/words are in riddle-l
 - Puzzle: sudoku 5x5
 - Comic: skating spin gag ("Watch my super spin!" "Go, Big Bear!" / WHOOSH! sfx "Too fast! Too fast!" / bear lands in snowpile, "Nice landing, Bear!" / "Best part of skating?" "The cocoa after!"); rink backdrop panels 1-2 (panel 2 mirrored), sledhill panel 3, cabin panel 4; bear tada/grin red beanie, scared/surprised red beanie, sit/sleepy red beanie + snowpile, hold/love red beanie + cocoa; fox cheer/happy blue earmuffs, point/worried blue earmuffs, hold/laugh blue earmuffs + mug; uni shrug/laugh purple scarf
 - Critter: Sea Otter (Mike Baird / Wikimedia Commons, CC BY 2.0) commons:Sea-otter-morro-bay_13.jpg; fact: densest fur of any animal, up to a million hairs per square inch
+
+## 2026-12-09
+- Headline: "The DIA's Modern Art Is Back!" [arts] [local] (WXYZ Detroit, "The Detroit Institute of Arts unveils 20 reimagined galleries with 375 works," Nov. 2026 + Deep Arrival, Oct. 31, 2026 + WDIV ClickOnDetroit GO Guide, Dec. 3, 2026; Reimagine Modern Art opened Nov 15, 2026, first reinstallation since 2007, mid-1800s to mid-1900s realism to abstraction, a Detroit artist in every gallery, free for Wayne/Oakland/Macomb residents)
+- News: none printed, no room (MDA box, crossword, sports page); not printed: Tech Corner: Computer Teammates Beat the Ender Dragon [tech] (Science News Explores, Dec. 7, 2026; Google DeepMind, 4 AI agents, 27 hours, 605 respawns); A Lost Stuffed Otter Gets an Airport Job [world] (UPI, Dec. 7, 2026; Pinky Galaxy, Bismarck ND airport); The Runaway Gingerbread Man [people] (Good News Network, Dec. 4, 2026)
+- Extras: printed: Fun Fact, snow is see-through ice that scatters light (NSIDC); not printed: This Week in History, Amundsen reaches the South Pole Dec. 14, 1911 (HISTORY.com, Britannica)
+- Word: gallery
+- Headline photo: no photo (palette icon); Openverse and Wikimedia Commons rate-limited (429)
+- Sports: Tuesday scores Celtics 111, Hawks 97 and Spurs 109, Grizzlies 91 (NBA Cup semifinals; ESPN API + CBS Sports); Hurricanes 6, Rangers 0 and Panthers 7, Bruins 3 confirmed (ESPN API + NHL API) but cut for space. Lions report: 9-3, beat Falcons 20-12, next Sun Dec 13 vs Titans at Ford Field 1:00 pm (ESPN API + CBS). Tonight: Red Wings at Devils 7:00 (NHL API + ESPN + CBS). Seaholm/Groves: Seaholm boys basketball beat Berkley 79-73; Groves girls host Bloomfield Hills tonight 7:00 (MaxPreps only)
+- Homework: Elle social studies quiz (Michigan's First People) Thu or Fri
+- Puzzle: crossword PIZZA, ARTIST, GALLERY, TITANS, SHAPES
+- Comic: snowball-armor gag ("Snowball fight!" "Wait! I need armor!" / "Brick armor: ON!" "So shiny!" / SPLAT! sfx "Got you!" / "No problem. I just snap back on!"); playground backdrop panels 1-2 (panel 2 mirrored), sledhill backdrop panels 3-4 (panel 4 mirrored); fox hold/grin blue beanie + snowball, cheer/laugh blue beanie; bob scared/surprised, tada/proud red cape + yellow cap, facepalm/worried red cape + yellow cap, shrug/grin yellow cap; uni cheer/laugh purple scarf; Mackenzie sit/wink
+- Critter: none (Wednesday)
