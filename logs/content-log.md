@@ -578,3 +578,15 @@ Read before building; append after printing. Riddles/jokes/words are in riddle-l
 - Puzzle: crossword PIZZA, ARTIST, GALLERY, TITANS, SHAPES
 - Comic: snowball-armor gag ("Snowball fight!" "Wait! I need armor!" / "Brick armor: ON!" "So shiny!" / SPLAT! sfx "Got you!" / "No problem. I just snap back on!"); playground backdrop panels 1-2 (panel 2 mirrored), sledhill backdrop panels 3-4 (panel 4 mirrored); fox hold/grin blue beanie + snowball, cheer/laugh blue beanie; bob scared/surprised, tada/proud red cape + yellow cap, facepalm/worried red cape + yellow cap, shrug/grin yellow cap; uni cheer/laugh purple scarf; Mackenzie sit/wink
 - Critter: none (Wednesday)
+
+## 2026-12-10
+- Headline: "Step Back in Time at the Dickens Festival" [local] (Holly Dickens Festival official site, 2026, 53rd annual, final weekend Dec 12-13, Sat 11-6, Sun 12-5, free, carolers, Victorian magic, chestnuts, Tiny Tim's Santa tent + LittleGuide Detroit, "90+ Holiday Events for Metro Detroit Families This Weekend (December 10-13)," Dec. 6, 2026 + WXYZ, "Holly's Dickens Festival celebrates 52 years of spreading holiday cheer," Dec. 2025; started with three shop owners)
+- News: none printed, no room (MDA box, sudoku, word box in right column); not printed: Make a Wish on a Shooting Star, Geminids peak Dec 13-14 [science] (EarthSky Geminid guide 2026 + Good News Network, Dec. 9, 2026); Squirrels Swipe the Holiday Lights [animals] (UPI, Dec. 9, 2026; Airdrie, Alberta Festival of Lights); A Teen's Eggs Help Kids Go to School [people] (Good News Network, Dec. 9, 2026; Masimba Masenda, Fort Worth)
+- Extras: none printed; not printed: This Week in History, Amundsen reaches the South Pole Dec. 14, 1911 (HISTORY.com, Britannica); Chanukah fun fact, sufganiyot (My Jewish Learning)
+- Word: festive
+- Headline photo: no photo (music icon); the only Openverse candidate (openverse:4bc49d1e-7d59-49be-af46-63cd83514bfc, "Victorian Christmas Caroling by the Tree") was a painted illustration with printed text, rejected; other downloads rate-limited (429)
+- Sports: Wednesday scores Devils 7, Red Wings 1 and Stars 3, Maple Leafs 0 (NHL API + ESPN API + CBS Sports); Kings 6, Sharks 3 confirmed but cut for space; no NBA games. Lions report: 9-3, beat Falcons 20-12, next Sun Dec 13 vs Titans at Ford Field 1:00 pm (ESPN API + CBS). Tonight: Pistons at 76ers 7:00 (ESPN API + CBS); Red Wings next Fri vs Rangers 7:00 (NHL API + ESPN). Seaholm/Groves left out (MaxPreps only, no room)
+- Homework: Elle social studies quiz (Michigan's First People) Thu or Fri
+- Puzzle: sudoku 5x5
+- Comic: ravioli-pillows gag ("Lunch today: cheese ravioli!" "Ravi-WHO-li?" / "Little pasta pillows with cheese inside!" "Yum!" / "Later..." "Big Bear! Why are you napping?" / "You said PILLOWS!" "Woof!"); drawn kitchen scene panels 1-2 (panel 2 mirrored), bedroom backdrop panels 3-4 (panel 4 mirrored); fox point/happy green scarf, shrug/grin green scarf; bear think/surprised red beanie, sit/sleepy red beanie, tada/grin red beanie; uni cheer/love purple bow, stand/surprised purple bow; Mackenzie dance/laugh
+- Critter: none (Thursday)
