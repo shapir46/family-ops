@@ -590,3 +590,15 @@ Read before building; append after printing. Riddles/jokes/words are in riddle-l
 - Puzzle: sudoku 5x5
 - Comic: ravioli-pillows gag ("Lunch today: cheese ravioli!" "Ravi-WHO-li?" / "Little pasta pillows with cheese inside!" "Yum!" / "Later..." "Big Bear! Why are you napping?" / "You said PILLOWS!" "Woof!"); drawn kitchen scene panels 1-2 (panel 2 mirrored), bedroom backdrop panels 3-4 (panel 4 mirrored); fox point/happy green scarf, shrug/grin green scarf; bear think/surprised red beanie, sit/sleepy red beanie, tada/grin red beanie; uni cheer/love purple bow, stand/surprised purple bow; Mackenzie dance/laugh
 - Critter: none (Thursday)
+
+## 2026-12-11
+- Headline: "Shooting Stars Light Up the Sky Sunday Night" [science] (NASA Watch the Skies, "Dark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids," Dec. 8, 2026 + Space.com Geminids 2026 guide; peak night Dec 13-14, ~50/hour, best ~3 a.m., parent asteroid 3200 Phaethon >3 miles wide, crescent moon sets ~9 p.m., active through Dec 17)
+- News: printed: Visit Santa in Shain Park This Weekend [local] (Pure Michigan/michigan.org Santa House listing + downtownbirmingham.com events; Santa House Sat-Sun Dec 12-13 10-4, appointments 10-1, free; carriage rides 11-3); not printed, no room: A Teen's Eggs Help Kids Go to School [people] (Good News Network; Masimba Masenda, Fort Worth)
+- Extras: printed: This Week in History, Amundsen reaches the South Pole Dec. 14, 1911 (Britannica)
+- Word: dazzle
+- Headline photo: no photo (star icon); NASA image NHQ202108110003 (Perseid meteor, NASA/Bill Ingalls) downloaded but dropped for space; Openverse and Wikimedia Commons rate-limited (429)
+- Sports: Thursday scores Pistons 110, 76ers 93 (ESPN API + CBS Sports); Vikings 10, Patriots 9 (TNF; ESPN API + CBS Sports). Lions report: 9-3, host Titans Sun Dec 13 1:00 pm (ESPN API + CBS). Tonight: Red Wings vs Rangers 7:00 (NHL API + ESPN); Elle's game 7:15. Fantasy top performers left out (no second source). Seaholm/Groves left out
+- Homework: Elle social studies quiz (Michigan's First People) Thu or Fri
+- Puzzle: crossword METEOR, SANTA, FISH, DAZZLE, STARS
+- Comic: meteor-shower nap gag ("Shooting stars Sunday night!" "Can I make a wish?" / "Wake me up at 3 a.m." / "3 a.m...." "BEAR! WAKE UP!" "Zzzz..." / "You missed it!" "I wished for more sleep!"); drawn night scene panels 1-3 (panel 2 mirrored), fireplace backdrop panel 4 (mirrored); fox point/surprised green beanie, run/worried green beanie, facepalm/laugh green beanie; uni stand/happy gold scarf + stars prop; bear sit/sleepy blue scarf (panels 2-3), hold/grin blue scarf + cocoa; Mackenzie sit/grin
+- Critter: none (Friday; Openverse and Wikimedia Commons rate-limited, 429)

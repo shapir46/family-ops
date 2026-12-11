@@ -1,0 +1,645 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T11:27:56+00:00",
+ "window": {
+  "start": "2026-12-11",
+  "end": "2026-12-21"
+ },
+ "kids": {
+  "Ari": {
+   "color": "#2563EB",
+   "initial": "A"
+  },
+  "Elle": {
+   "color": "#DB2777",
+   "initial": "E"
+  },
+  "Leo": {
+   "color": "#16A34A",
+   "initial": "L"
+  },
+  "Lila": {
+   "color": "#9333EA",
+   "initial": "Li"
+  }
+ },
+ "events": [
+  {
+   "date": "2026-12-11",
+   "title": "Swim practice",
+   "kids": [
+    "Ari"
+   ],
+   "start": "18:45",
+   "end": "20:00",
+   "end_date": null,
+   "location": "BHHS",
+   "kind": "practice",
+   "details": null,
+   "sources": [
+    "Swim · Red Group"
+   ],
+   "status": null,
+   "id": "2026-12-11|18:45|swim practice"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Soccer game vs MDA U9G-White",
+   "kids": [
+    "Elle"
+   ],
+   "start": "19:15",
+   "end": "20:15",
+   "end_date": null,
+   "location": "Total Soccer Royal Oak Mini Field, Total Soccer Royal Oak, Lexington Boulevard, Royal Oak, MI, USA",
+   "kind": "game",
+   "details": "arrive 7:00 pm, black-black-black",
+   "sources": [
+    "PlayMetrics"
+   ],
+   "status": null,
+   "id": "2026-12-11|19:15|soccer game vs mda u9g white"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "No swim practice (all groups)",
+   "kids": [
+    "Ari"
+   ],
+   "start": null,
+   "end": null,
+   "end_date": null,
+   "location": null,
+   "kind": "event",
+   "details": null,
+   "sources": [
+    "Swim · Meets & Team Events"
+   ],
+   "status": null,
+   "id": "2026-12-12|allday|no swim practice all groups"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Swim: Registration Deadline for Indy Circle City Classic - Cuts Required",
+   "kids": [
+    "Ari"
+   ],
+   "start": null,
+   "end": null,
+   "end_date": null,
+   "location": null,
+   "kind": "event",
+   "details": null,
+   "sources": [
+    "Swim · Meets & Team Events"
+   ],
+   "status": null,
+   "id": "2026-12-13|allday|swim registration deadline for indy circ"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Swim: SDBD",
+   "kids": [
+    "Ari"
+   ],
+   "start": "15:00",
+   "end": "17:00",
+   "end_date": null,
+   "location": "Cranbrook",
+   "kind": "event",
+   "details": null,
+   "sources": [
+    "Swim · Meets & Team Events",
+    "Swim · Red Group"
+   ],
+   "status": null,
+   "id": "2026-12-13|15:00|swim sdbd"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Soccer practice",
+   "kids": [
+    "Elle"
+   ],
+   "start": "17:00",
+   "end": "18:15",
+   "end_date": null,
+   "location": "UWM Sports Complex Field 1, 867 S Blvd E, Pontiac, MI 48341, USA",
+   "kind": "practice",
+   "details": null,
+   "sources": [
+    "PlayMetrics"
+   ],
+   "status": null,
+   "id": "2026-12-14|17:00|soccer practice"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Swim: SDBD",
+   "kids": [
+    "Ari"
+   ],
+   "start": "18:30",
+   "end": "20:30",
+   "end_date": null,
+   "location": "NHMS",
+   "kind": "event",
+   "details": null,
+   "sources": [
+    "Swim · Meets & Team Events"
+   ],
+   "status": null,
+   "id": "2026-12-14|18:30|swim sdbd"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Swim practice",
+   "kids": [
+    "Ari"
+   ],
+   "start": "19:15",
+   "end": "20:30",
+   "end_date": null,
+   "location": "NHMS",
+   "kind": "practice",
+   "details": null,
+   "sources": [
+    "Swim · Red Group"
+   ],
+   "status": null,
+   "id": "2026-12-14|19:15|swim practice"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Swim practice",
+   "kids": [
+    "Ari"
+   ],
+   "start": "18:45",
+   "end": "20:00",
+   "end_date": null,
+   "location": "BHHS",
+   "kind": "practice",
+   "details": null,
+   "sources": [
+    "Swim · Red Group"
+   ],
+   "status": null,
+   "id": "2026-12-15|18:45|swim practice"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Swim: Registration Deadline - USSC Odd Age Meet (1/15/27-1/17/27)",
+   "kids": [
+    "Ari"
+   ],
+   "start": null,
+   "end": null,
+   "end_date": null,
+   "location": null,
+   "kind": "event",
+   "details": null,
+   "sources": [
+    "Swim · Meets & Team Events"
+   ],
+   "status": null,
+   "id": "2026-12-16|allday|swim registration deadline ussc odd age "
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Swim: SDBD",
+   "kids": [
+    "Ari"
+   ],
+   "start": "18:30",
+   "end": "20:30",
+   "end_date": null,
+   "location": "NHMS",
+   "kind": "event",
+   "details": null,
+   "sources": [
+    "Swim · Meets & Team Events"
+   ],
+   "status": null,
+   "id": "2026-12-16|18:30|swim sdbd"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Swim practice",
+   "kids": [
+    "Ari"
+   ],
+   "start": "19:15",
+   "end": "20:30",
+   "end_date": null,
+   "location": "NHMS",
+   "kind": "practice",
+   "details": null,
+   "sources": [
+    "Swim · Red Group"
+   ],
+   "status": null,
+   "id": "2026-12-16|19:15|swim practice"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Soccer practice",
+   "kids": [
+    "Elle"
+   ],
+   "start": "18:15",
+   "end": "19:30",
+   "end_date": null,
+   "location": "Pinnacle Performance Center small field, 312 Park St, Troy, MI 48083, USA",
+   "kind": "practice",
+   "details": null,
+   "sources": [
+    "PlayMetrics"
+   ],
+   "status": null,
+   "id": "2026-12-17|18:15|soccer practice"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Swim practice",
+   "kids": [
+    "Ari"
+   ],
+   "start": "18:45",
+   "end": "20:00",
+   "end_date": null,
+   "location": "BHHS",
+   "kind": "practice",
+   "details": null,
+   "sources": [
+    "Swim · Red Group"
+   ],
+   "status": null,
+   "id": "2026-12-17|18:45|swim practice"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Swim practice",
+   "kids": [
+    "Ari"
+   ],
+   "start": "18:45",
+   "end": "20:00",
+   "end_date": null,
+   "location": "BHHS",
+   "kind": "practice",
+   "details": null,
+   "sources": [
+    "Swim · Red Group"
+   ],
+   "status": null,
+   "id": "2026-12-18|18:45|swim practice"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Soccer game vs Nationals Oakland Girls U9 Red",
+   "kids": [
+    "Elle"
+   ],
+   "start": "19:15",
+   "end": "20:15",
+   "end_date": null,
+   "location": "Total Soccer Royal Oak Mini Field, Total Soccer Royal Oak, Lexington Boulevard, Royal Oak, MI, USA",
+   "kind": "game",
+   "details": "arrive 7:00 pm, black-black-black",
+   "sources": [
+    "PlayMetrics"
+   ],
+   "status": null,
+   "id": "2026-12-18|19:15|soccer game vs nationals oakland girls u"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "No swim practice (all groups)",
+   "kids": [
+    "Ari"
+   ],
+   "start": null,
+   "end": null,
+   "end_date": null,
+   "location": null,
+   "kind": "event",
+   "details": null,
+   "sources": [
+    "Swim · Meets & Team Events"
+   ],
+   "status": null,
+   "id": "2026-12-19|allday|no swim practice all groups"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Swim: Candy Cane Classic Meet",
+   "kids": [
+    "Ari"
+   ],
+   "start": null,
+   "end": null,
+   "end_date": null,
+   "location": "Waterford Kettering",
+   "kind": "event",
+   "details": null,
+   "sources": [
+    "Swim · Meets & Team Events"
+   ],
+   "status": null,
+   "id": "2026-12-19|allday|swim candy cane classic meet"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "No swim practice (all groups)",
+   "kids": [
+    "Ari"
+   ],
+   "start": null,
+   "end": null,
+   "end_date": null,
+   "location": null,
+   "kind": "event",
+   "details": null,
+   "sources": [
+    "Swim · Meets & Team Events"
+   ],
+   "status": null,
+   "id": "2026-12-20|allday|no swim practice all groups"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Swim: SDBD",
+   "kids": [
+    "Ari"
+   ],
+   "start": "18:30",
+   "end": "20:30",
+   "end_date": null,
+   "location": "NHMS",
+   "kind": "event",
+   "details": null,
+   "sources": [
+    "Swim · Meets & Team Events"
+   ],
+   "status": null,
+   "id": "2026-12-21|18:30|swim sdbd"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Swim practice",
+   "kids": [
+    "Ari"
+   ],
+   "start": "19:15",
+   "end": "20:30",
+   "end_date": null,
+   "location": "NHMS",
+   "kind": "practice",
+   "details": null,
+   "sources": [
+    "Swim · Red Group"
+   ],
+   "status": null,
+   "id": "2026-12-21|19:15|swim practice"
+  }
+ ],
+ "actions": [],
+ "fyi": [],
+ "conflicts": [
+  {
+   "date": "2026-12-14",
+   "kids": [
+    "Ari"
+   ],
+   "a": "Swim: SDBD",
+   "b": "Swim practice",
+   "a_time": "18:30",
+   "b_time": "19:15"
+  },
+  {
+   "date": "2026-12-16",
+   "kids": [
+    "Ari"
+   ],
+   "a": "Swim: SDBD",
+   "b": "Swim practice",
+   "a_time": "18:30",
+   "b_time": "19:15"
+  },
+  {
+   "date": "2026-12-21",
+   "kids": [
+    "Ari"
+   ],
+   "a": "Swim: SDBD",
+   "b": "Swim practice",
+   "a_time": "18:30",
+   "b_time": "19:15"
+  }
+ ],
+ "lunch": {
+  "line": "Lunch menu: today's cell could not be read.",
+  "entree": null
+ },
+ "weather": {
+  "hi": 40,
+  "today": "Partly Sunny",
+  "today_detail": "Partly sunny. High near 40, with temperatures falling to around 38 in the afternoon. West northwest wind 6 to 12 mph, with gusts as high as 20 mph.",
+  "tonight_low": 27,
+  "tonight": "Partly Cloudy",
+  "icon": "partly",
+  "forecast": [
+   {
+    "date": "2026-12-12",
+    "day": "Sat",
+    "hi": 50,
+    "lo": 42,
+    "short": "Mostly Sunny",
+    "icon": "partly"
+   },
+   {
+    "date": "2026-12-13",
+    "day": "Sun",
+    "hi": 47,
+    "lo": 33,
+    "short": "Light Rain",
+    "icon": "rain"
+   },
+   {
+    "date": "2026-12-14",
+    "day": "Mon",
+    "hi": 39,
+    "lo": 28,
+    "short": "Chance Rain And Snow",
+    "icon": "snow"
+   },
+   {
+    "date": "2026-12-15",
+    "day": "Tue",
+    "hi": 36,
+    "lo": 24,
+    "short": "Chance Rain And Snow",
+    "icon": "snow"
+   }
+  ],
+  "source": "National Weather Service",
+  "updated": "2026-12-11T08:24:05+00:00"
+ },
+ "mda": {
+  "title": "MDA Kicks &amp; Giggles",
+  "items": [
+   "<span class='gm-when'>Last game · Fri Dec 4</span><span class='gm-match'>MDA vs S'Mores</span><span class='gm-loc'>Total Soccer Royal Oak Mini Field, Royal Oak</span><span class='gm-extra'>Final score coming soon.</span>",
+   "<span class='gm-when'>Today · 7:15 pm</span><span class='gm-match'>MDA vs MDA U9G-White</span><span class='gm-loc'>Total Soccer Royal Oak Mini Field, Royal Oak</span><span class='gm-extra'>Arrive 7:00 pm · Uniform: black-black-black</span>"
+  ]
+ },
+ "spartans": null,
+ "fantasy": {
+  "league": "Quarton 5th Grade DAWGS",
+  "team": "LamARI SHAPson",
+  "record": "13-0",
+  "rank": 1,
+  "teams": 10,
+  "week": 14,
+  "points_for": 2024.3,
+  "active": true,
+  "latest_period": 14,
+  "this_week": {
+   "week": 14,
+   "opponent": "The Jude Crew",
+   "score": 13.0,
+   "opp_score": 0.0,
+   "winner": "UNDECIDED",
+   "proj": 140.6,
+   "opp_proj": 108.2,
+   "top": {
+    "name": "Vikings D/ST",
+    "pos": "D/ST",
+    "pts": 13.0
+   },
+   "opp_top": null
+  },
+  "last_week": {
+   "week": 13,
+   "opponent": "Frankly, I came to win",
+   "score": 112.3,
+   "opp_score": 92.6,
+   "winner": "HOME",
+   "proj": null,
+   "opp_proj": null,
+   "top": {
+    "name": "Jahmyr Gibbs",
+    "pos": "RB",
+    "pts": 23.5
+   },
+   "opp_top": {
+    "name": "CeeDee Lamb",
+    "pos": "WR",
+    "pts": 20.9
+   },
+   "result": "W"
+  }
+ },
+ "ari_fantasy": {
+  "title": "Ari&#8217;s Fantasy Team: LamARI SHAPson",
+  "items": [
+   "13–0, 1st of 10",
+   "<b>Week 14</b> vs The Jude Crew",
+   "Score: <b>13.0–0.0</b>, leading",
+   "Projected: 140.6–108.2"
+  ]
+ },
+ "almanac": [
+  {
+   "date": "2026-12-11",
+   "holidays": [
+    "Chanukah: 8 Candles"
+   ],
+   "shabbat": {
+    "sunset": "5:00 pm",
+    "source": "Hebcal"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "holidays": [
+    "Chanukah: 8th Day"
+   ],
+   "shabbat": null
+  }
+ ],
+ "announcements": null,
+ "due": [
+  {
+   "source": "league_schedules",
+   "who": "claude",
+   "what": "Re-check data/schedules/* against league sites and emails (MCE basketball, Snaptivities)",
+   "why": "never checked"
+  },
+  {
+   "source": "sunday_school",
+   "who": "jacob",
+   "what": "Temple Israel Sunday School calendar -> data/calendars/temple-israel-YYYY-YY.yaml (Jacob to supply; Temple Beth El dropped 2026-10-10)",
+   "why": "not supplied yet"
+  }
+ ],
+ "delivery": {
+  "email": null,
+  "dashboard": null,
+  "print": null,
+  "filed": null
+ },
+ "meta": {
+  "sources": {
+   "playmetrics_feed": {
+    "ok": true,
+    "count": null
+   },
+   "playmetrics": {
+    "ok": true,
+    "count": 4
+   },
+   "playmetrics_past": {
+    "ok": true,
+    "count": 9
+   },
+   "schedules": {
+    "ok": true,
+    "count": 0
+   },
+   "feeds": {
+    "ok": true,
+    "count": 18
+   },
+   "schedules_past": {
+    "ok": true,
+    "count": 7
+   },
+   "mce_results": {
+    "ok": true,
+    "count": null
+   },
+   "district_calendar": {
+    "ok": true,
+    "count": 0
+   },
+   "lunch": {
+    "ok": true,
+    "count": null
+   },
+   "weather": {
+    "ok": true,
+    "count": null
+   },
+   "fantasy": {
+    "ok": true,
+    "count": null
+   },
+   "almanac": {
+    "ok": true,
+    "count": 2
+   }
+  },
+  "warnings": []
+ }
+}
