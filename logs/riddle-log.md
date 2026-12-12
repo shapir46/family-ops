@@ -58,3 +58,4 @@
 2026-12-09 | What did one Chanukah candle say to the other? "Are you going out tonight?" | gallery
 2026-12-10 | What do you get if you eat the holiday decorations? Tinsel-itis! | festive
 2026-12-11 | Why did the meteor ace school? It was a super bright student! | dazzle
+2026-12-12 | What do you call a lizard in a snowstorm? A blizzard lizard! | cooperate

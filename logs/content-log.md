@@ -602,3 +602,15 @@ Read before building; append after printing. Riddles/jokes/words are in riddle-l
 - Puzzle: crossword METEOR, SANTA, FISH, DAZZLE, STARS
 - Comic: meteor-shower nap gag ("Shooting stars Sunday night!" "Can I make a wish?" / "Wake me up at 3 a.m." / "3 a.m...." "BEAR! WAKE UP!" "Zzzz..." / "You missed it!" "I wished for more sleep!"); drawn night scene panels 1-3 (panel 2 mirrored), fireplace backdrop panel 4 (mirrored); fox point/surprised green beanie, run/worried green beanie, facepalm/laugh green beanie; uni stand/happy gold scarf + stars prop; bear sit/sleepy blue scarf (panels 2-3), hold/grin blue scarf + cocoa; Mackenzie sit/grin
 - Critter: none (Friday; Openverse and Wikimedia Commons rate-limited, 429)
+
+## 2026-12-12 (Weekend Edition, Dec 12-13)
+- Headline: "Winter Fun at Michigan Central" [local] (WXYZ, "Winter at the Station returns to Michigan Central with live music, markets, movies & more," 2026 + Michigan Public, "Here are 28 things to do in Michigan this weekend, December 11-13," Dec. 10, 2026 + ma.to listing; third year, Nov 21-Dec 27, free, Family Zones with letters to Santa, games, LED-wall coloring, Sunday holiday movies, Winter Market Dec 18-20 with up to 40 makers)
+- News: printed: Tech Corner: Computer Teammates Beat the Ender Dragon [tech] (Science News Explores, Kathryn Hulick, Dec. 7, 2026; Google DeepMind, Maxence Faldor, 4 AI agents, 27 hours, 605 deaths, "GG team!"); not printed, no room: Squirrels Swipe the Holiday Lights [animals] (BroBible, Dec. 9, 2026 + Dexerto; Airdrie Festival of Lights, 30th year, ~$1,500 of bulbs, "Squirrelgate")
+- Extras: none printed; not printed: Chanukah fun fact, sufganiyot (My Jewish Learning)
+- Word: cooperate
+- Headline photo: no photo (star icon); Openverse and Wikimedia Commons rate-limited (429)
+- Sports: Friday scores Celtics 94, Spurs 84 (NBA Cup Final; ESPN API + CBS Sports); Rangers 5, Red Wings 4 OT (ESPN API + NHL API); Flyers 4, Flames 0 confirmed but cut for space. Lions report: 9-3, host Titans (2-10) Sun Dec 13 1:00 pm FOX (ESPN API + CBS). Weekend: Red Wings vs Panthers Sat 7:00 (NHL API + ESPN + CBS); Pistons at Pacers Sun 5:00 (ESPN + CBS). Seaholm/Groves left out
+- Homework: none
+- Puzzle: sudoku 5x5
+- Comic: gingerbread-house skylight gag ("Let's build a gingerbread house!" "I'll get the cookies!" / "One for the house... one for me!" / "Um... where's the roof?" / "It has a skylight!" "Big Bear!"); bakery backdrop panel 1, bakery mirrored panel 2, drawn kitchen scene panel 3 with cake prop, fireplace backdrop mirrored panel 4; fox point/happy red beanie, shrug/worried red beanie, facepalm/laugh red beanie; bear cheer/grin green scarf, hold/love green scarf + cookie, tada/proud green scarf; uni think/surprised gold bow; Mackenzie sit/grin
+- Critter: none (Saturday)
